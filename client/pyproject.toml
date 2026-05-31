@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "loganalyzer-local-bridge"
+version = "0.1.0"
+description = "AegisMesh LogAnalyzer local bridge service"
+authors = ["AegisMesh Team"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = ">=0.129.0,<1.0.0"
+uvicorn = {extras = ["standard"], version = ">=0.24.0,<1.0.0"}
+httpx = ">=0.25.2,<1.0.0"
+watchdog = "^4.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.3"
+pytest-asyncio = "^0.21.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
